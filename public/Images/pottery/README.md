@@ -11,6 +11,11 @@ appears when you click a piece):
 - `cobalt-cup.jpg` — the cream tumbler with the cobalt interior
 - `periwinkle-bowl.jpg` — the wide, shallow bowl in mottled blue
 - `sage-bowl.jpg` — the straight-sided bowl with the sage interior
+- `stamped-dish.jpg` — the low pistachio dish with RH stamped in the floor
+- `flared-bowl.jpg` — the pistachio bowl with the flared rim
+- `pistachio-cup.jpg` — the straight little pistachio cup
+- `little-bowl.jpg` — the small, deep pistachio bowl
+- `round-bowl.jpg` — the rounded pistachio bowl with the crawl line inside
 
 Any orientation is fine — the field-notes plate crops to a square, so a roughly
 centred pot works best. If you use different filenames, update the `photo` paths in

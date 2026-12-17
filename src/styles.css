@@ -212,6 +212,13 @@
 .pot-level:nth-child(even) .pot-stand:nth-child(3) .pot-vessel { width: clamp(84px, 12.6vw, 122px); }
 .pot-level:nth-child(even) .pot-stand:nth-child(2) { margin-left: clamp(-24px, -3.2vw, -12px); }
 .pot-level:nth-child(even) .pot-stand:nth-child(3) { margin-left: clamp(-32px, -4.4vw, -17px); }
+/* the third shelf starts a little closer to the end of the board than the first and
+   runs its own sizes, so it doesn't repeat the top row */
+.pot-level:nth-child(3) .pot-level-pots { padding-left: clamp(10px, 3vw, 30px); }
+.pot-level:nth-child(3) .pot-stand:nth-child(1) .pot-vessel { width: clamp(84px, 12.6vw, 124px); }
+.pot-level:nth-child(3) .pot-stand:nth-child(2) .pot-vessel { width: clamp(76px, 11.4vw, 112px); }
+.pot-level:nth-child(3) .pot-stand:nth-child(3) .pot-vessel { width: clamp(80px, 12vw, 118px); }
+.pot-level:nth-child(3) .pot-stand:nth-child(3) { margin-left: clamp(-28px, -3.8vw, -15px); }
 /* a real-ish wooden shelf board: a lit top edge, grain along the length, a darker
    under-face for thickness, and a soft cast shadow — floating (no cartoon brackets). */
 /* natural, lighter matte wood; the two shelves differ in length so they don't read

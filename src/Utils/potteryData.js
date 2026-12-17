@@ -126,13 +126,98 @@ export const potteryPieces = [
       next: 'Even the wall out from the base up before the last pull, and true the rim as I finish.',
     },
   },
+  {
+    id: 'stamped-dish',
+    name: 'Stamped dish',
+    form: 'Wheel-thrown low dish',
+    glaze: 'Pistachio green',
+    fired: 'Dec 2026',
+    art: 'stampedDish',
+    accent: '#8A9E5B',
+    photo: '/Images/pottery/stamped-dish.jpg',
+    tag: { nice: 'RH stamp', oops: 'centre nub' },
+    notes: {
+      tried: 'A low, straight-sided dish, and the first one with my RH stamp pressed into the floor.',
+      nice: 'The green pooled darker in the floor and picked out every throwing ring around the stamp.',
+      oops: 'I left a little nub dead centre where the floor never got compressed flat.',
+      next: 'Compress the floor properly with a rib before I open up the walls.',
+    },
+  },
+  {
+    id: 'flared-bowl',
+    name: 'Flared bowl',
+    form: 'Wheel-thrown bowl',
+    glaze: 'Pistachio green',
+    fired: 'Dec 2026',
+    art: 'flaredBowl',
+    accent: '#8A9E5B',
+    photo: '/Images/pottery/flared-bowl.jpg',
+    tag: { nice: 'flared lip', oops: 'glaze crawled' },
+    notes: {
+      tried: 'A bowl with the rim pushed out into a flare, the first batch in the new pistachio green.',
+      nice: 'The flare stayed even all the way round, and the green went deep and glossy inside.',
+      oops: 'The glaze crawled just under the rim, pulling back into pale bare lines of clay.',
+      next: 'Wipe the bisque down before glazing and keep the coat thinner so it holds on.',
+    },
+  },
+  {
+    id: 'pistachio-cup',
+    name: 'Pistachio cup',
+    form: 'Wheel-thrown cup',
+    glaze: 'Pistachio green',
+    fired: 'Dec 2026',
+    art: 'pistachioCup',
+    accent: '#8A9E5B',
+    photo: '/Images/pottery/pistachio-cup.jpg',
+    tag: { nice: 'green rim', oops: 'thin outside' },
+    notes: {
+      tried: 'A small straight cup, walls kept upright instead of letting them open into a bowl.',
+      nice: 'The green gathered at the rim and faded into a speckled sand down the sides.',
+      oops: 'The glaze went thin on the outside so it reads more beige than green, and the wall bellies out near the foot.',
+      next: 'A longer dip for the outside, and keep the wall straight right down to the foot.',
+    },
+  },
+  {
+    id: 'little-bowl',
+    name: 'Little bowl',
+    form: 'Wheel-thrown small bowl',
+    glaze: 'Pistachio green',
+    fired: 'Dec 2026',
+    art: 'littleBowl',
+    accent: '#8A9E5B',
+    photo: '/Images/pottery/little-bowl.jpg',
+    tag: { nice: 'rings show', oops: 'rim dips' },
+    notes: {
+      tried: 'A small, deep bowl with near-straight walls.',
+      nice: 'The throwing rings show right through the glaze on the outside, and it pooled glassy in the bottom.',
+      oops: 'The rim dips a little on one side, so it doesn\'t sit quite level.',
+      next: 'Level the rim with a needle tool before it firms up.',
+    },
+  },
+  {
+    id: 'round-bowl',
+    name: 'Round bowl',
+    form: 'Wheel-thrown bowl',
+    glaze: 'Pistachio green',
+    fired: 'Dec 2026',
+    art: 'roundBowl',
+    accent: '#8A9E5B',
+    photo: '/Images/pottery/round-bowl.jpg',
+    tag: { nice: 'soft curve', oops: 'crawl line' },
+    notes: {
+      tried: 'A rounder bowl, with one curve carried from the foot all the way up to the rim.',
+      nice: 'The curve came out smooth and even, and the green went rich where it pooled inside.',
+      oops: 'The glaze split along one line inside and pulled back to bare clay, like a crack running across the bowl.',
+      next: 'Same as the flared one, a clean bisque and a thinner coat.',
+    },
+  },
 ];
 
 // Total pots off the wheel so far. Only the finished ones (glazed, fired, and
 // photographed) earn a spot on the shelf above and appear in `potteryPieces`;
 // this counts everything thrown, including pieces still drying or unglazed.
 // Bump it as more come out of the kiln.
-export const potsThrown = 10;
+export const potsThrown = 12;
 
 // Little kiln-log stats for the masthead. `pieces` is everything thrown;
 // `finished` is how many made it onto the shelf.
