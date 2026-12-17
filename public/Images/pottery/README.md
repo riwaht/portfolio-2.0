@@ -15,7 +15,7 @@ appears when you click a piece):
 - `flared-bowl.jpg` — the pistachio bowl with the flared rim
 - `pistachio-cup.jpg` — the straight little pistachio cup
 - `little-bowl.jpg` — the small, deep pistachio bowl
-- `round-bowl.jpg` — the rounded pistachio bowl with the crawl line inside
+- `round-bowl.jpg` — the rounded pistachio bowl with the crawl lines inside
 
 Any orientation is fine — the field-notes plate crops to a square, so a roughly
 centred pot works best. If you use different filenames, update the `photo` paths in
