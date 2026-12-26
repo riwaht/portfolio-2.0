@@ -831,6 +831,43 @@ export const journeyPoints = [
     type: 'travel',
     description: 'A team trip to London. We ate our way through the city, Din Tai Fung included, and stopped by the new Harry Potter store.',
     professional: null,
+  },
+  {
+    id: 'amiens-dec-2026',
+    city: 'Amiens',
+    from: 'Paris', // trip left from the home base, not the previous stop
+    country: 'France',
+    geo: { lon: 2.3, lat: 49.89 },
+    get coordinates() { return geoToGrid(this.geo.lon, this.geo.lat); },
+    dateRange: '13 Dec 2026',
+    month: 12,
+    type: 'travel',
+    description: 'A Sunday day trip up to Amiens and back.',
+    professional: null,
+  },
+  {
+    id: 'beirut-dec-2026',
+    city: 'Beirut',
+    from: 'Paris', // Amiens was a day trip, so this flight left from Paris
+    country: 'Lebanon',
+    geo: { lon: 35.5, lat: 33.9 },
+    get coordinates() { return geoToGrid(this.geo.lon, this.geo.lat); },
+    dateRange: '24–31 Dec 2026',
+    month: 12,
+    type: 'upcoming',
+    description: 'Home for Christmas with family.',
+    itinerary: null,
+    professional: null,
+    kind: 'Homecoming',
+    region: 'Lebanon · Home',
+    nights: 7,
+    depart: 'Dec 24',
+    ret: 'Dec 31',
+    code: 'LB',
+    iata: 'BEY',
+    startDate: '2026-12-24',
+    endDate: '2026-12-31',
+    theme: 'city',
   }
 ];
 
@@ -865,7 +902,7 @@ const IATA = {
   'Hyères': 'TLN',
   Athens: 'ATH', Aegina: 'AEG', Corinth: 'COR', Meteora: 'MET',
   Zakynthos: 'ZTH', 'Cape Sounio': 'SOU', Nafplio: 'NAF', Crete: 'HER',
-  Paros: 'PAS', Delphi: 'DEL', 'Les Bois Francs': 'LBF',
+  Paros: 'PAS', Delphi: 'DEL', 'Les Bois Francs': 'LBF', Amiens: 'QAM',
 };
 
 export function iataFor(city) {
